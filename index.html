@@ -47,7 +47,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="flex: 1 1 0; min-width: 60px">
 <a href="#inicio" aria-label="estudio clericó, ir al inicio" style="display: inline-flex; padding: 4px 0"><img src="/_blob/0ee400474833ed30d7bf0a31880f1977" alt="" style="height: 44px; width: auto; display: block"></a>
 </div>
-<nav aria-label="Principal" style="flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 36px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px">
+<nav aria-label="Principal" style="flex: 0 1 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px clamp(14px, 3vw, 36px); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px">
 <a href="#proyectos" style="color: #17163A; text-decoration: none; padding: 12px 0">Proyectos</a>
 <a href="#servicios" style="color: #17163A; text-decoration: none; padding: 12px 0">Servicios</a>
 <a href="#curso" style="color: #17163A; text-decoration: none; padding: 12px 0">Curso</a>
@@ -62,9 +62,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <section id="inicio" style="position: relative; background: #5D5BE8; color: #FFFFFF; overflow: hidden">
 <video ref="{{vidRef}}" src="/_blob/6b41fa92b628dba69e03793832d968ee" poster="/_blob/47de79bed4540246edac3cb897bcd2a5" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1)"></video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: #5D5BE8; opacity: 0.78"></div>
-<div style="position: relative; padding: 4vw 2vw 3.6vw; display: flex; flex-direction: column; align-items: center; gap: 1.4vw">
-<div style="position: relative">
-<h1 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: 26.8vw; line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
+<div style="position: relative; padding: 56px 24px 64px; display: flex; flex-direction: column; align-items: center; gap: 1.4vw">
+<div style="position: relative; width: 100%; max-width: 1200px">
+<h1 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.2855), 342px); line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
 <img class="cl-bob" src="/_blob/7de2e8b0d258eb9e6cbfde8cd75ce859" alt="" style="position: absolute; left: 12%; top: 8%; width: 4.2vw; min-width: 32px; --r: -10deg; animation-duration: 5s">
 <img class="cl-bob" src="/_blob/3cf843ec70c9f394c08a1f265095a22c" alt="" style="position: absolute; left: 42%; top: 58%; width: 4.2vw; min-width: 32px; --r: 8deg; animation-duration: 6.5s; animation-delay: -2s">
 <img class="cl-bob" src="/_blob/6df71c476f3cecdf644373cd50170ba8" alt="" style="position: absolute; right: 9%; top: 12%; width: 5.6vw; min-width: 42px; --r: 6deg; animation-duration: 5.5s; animation-delay: -1s">
@@ -74,9 +74,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </section>
 
 
-<section id="proyectos" style="background: #ECEBFF; padding: 96px 24px">
+<section id="proyectos" style="background: #ECEBFF; padding: 96px clamp(10px, 3vw, 24px)">
 <div style="max-width: 1200px; margin: 0 auto; background: #FFFDF5; border-radius: 8px; padding: 14px; box-shadow: 0 20px 50px rgba(46,46,168,0.12); position: relative">
-<div style="border: 2px solid #5D5BE8; outline: 1px solid #5D5BE8; outline-offset: -8px; border-radius: 4px; padding: 104px 48px 64px">
+<div style="border: 2px solid #5D5BE8; outline: 1px solid #5D5BE8; outline-offset: -8px; border-radius: 4px; padding: 104px clamp(14px, 4vw, 48px) 64px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center">
 <div style="position: relative; display: inline-block">
 <h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(72px, 9vw, 132px); line-height: 1.3; color: #6563F0">Menú de ideas</h2>
@@ -86,10 +86,10 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </div>
 
 <div aria-hidden="true" style="display: flex; align-items: center; gap: 14px; margin: 20px auto 44px; max-width: 520px; color: #5D5BE8; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 3px; text-transform: uppercase"><span style="flex: 1; border-top: 1px solid #B9B7E0"></span>Platos de la casa<span style="flex: 1; border-top: 1px solid #B9B7E0"></span></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: 40px 64px">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(440px, 100%), 1fr)); gap: 40px 64px">
 <sc-for list="{{shown}}" as="p" hint-placeholder-count="6">
 <article style="display: flex; gap: 20px; align-items: flex-start">
-<button class="cl-card" onClick="{{p.open}}" aria-label="Ver proyecto completo: {{p.name}}" style="flex: none; width: 150px; aspect-ratio: 16 / 10.5; padding: 0; border: none; border-radius: 8px; overflow: hidden; background: #6DFFA3; cursor: zoom-in">
+<button class="cl-card" onClick="{{p.open}}" aria-label="Ver proyecto completo: {{p.name}}" style="flex: none; width: clamp(84px, 22vw, 150px); aspect-ratio: 16 / 10.5; padding: 0; border: none; border-radius: 8px; overflow: hidden; background: #6DFFA3; cursor: zoom-in">
 <img src="{{p.cover}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </button>
 <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
@@ -111,7 +111,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 
 <section id="servicios" aria-label="Servicios" style="position: relative; overflow: hidden; min-height: 1000px; height: 70vw; background: #1E1B2E; color: #F2EFE8">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, #2B2640 0%, #1E1B2E 100%)"></div>
-<h2 style="position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); margin: 0; text-align: center; font-family: 'Groot', sans-serif; font-weight: 400; font-size: 46vw; line-height: 1; white-space: nowrap; text-transform: uppercase; color: #F2EFE8">Servicios</h2>
+<h2 style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100%; max-width: 1200px; padding: 0 24px; box-sizing: border-box; margin: 0; text-align: center; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.49), 564px); line-height: 1; white-space: nowrap; text-transform: uppercase; color: #F2EFE8">Servicios</h2>
 <img class="cl-drift" src="/_blob/cd1aa95c36a34a97f70d840e563f8130" alt="" style="animation: clDrift 7s ease-in-out infinite; --dx: 10px; --dy: -12px; --r: -2deg; position: absolute; left: 7%; top: 16%; width: 9.5%; max-width: 190px; aspect-ratio: 1; object-fit: cover">
 <img class="cl-drift" src="/_blob/772fccb57ed7a9167dcd0b5e3f3d20bb" alt="" style="animation: clDrift 8s ease-in-out -2s infinite; --dx: -12px; --dy: 10px; --r: 2deg; position: absolute; right: 5%; top: 13%; width: 11%; max-width: 220px; aspect-ratio: 1; object-fit: cover">
 <img class="cl-drift" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 33%; top: 54%; width: 9%; max-width: 180px; aspect-ratio: 1; object-fit: cover">
@@ -221,7 +221,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <audio ref="{{audRef}}" src="/_blob/fcd579c57007816a1e2ff7beaab1f758" preload="metadata"></audio>
 <div style="display: flex; align-items: center; gap: 14px">
 <button onClick="{{aToggle}}" aria-label="{{aAria}}" style="width: 44px; height: 44px; flex: none; border: none; border-radius: 50%; background: #5D5BE8; color: #FFFFFF; font-size: 15px; cursor: pointer">{{aIcon}}</button>
-<div onClick="{{aSeek}}" aria-hidden="true" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 3px; height: 32px; cursor: pointer">
+<div onClick="{{aSeek}}" aria-hidden="true" style="flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; gap: 3px; height: 32px; cursor: pointer">
 <sc-for list="{{aBars}}" as="b" hint-placeholder-count="48">
 <span style="{{b.style}}"></span>
 </sc-for>
