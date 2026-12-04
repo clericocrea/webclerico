@@ -36,6 +36,45 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 @media (prefers-reduced-motion: reduce){.cl-blink,.cl-sky,.cl-track,.cl-bob,.cl-card{animation:none;transition:none}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
+<style>
+@media (max-width: 720px){
+.cl-hero-in{padding:72px 20px 80px!important}
+.cl-hero-h1{white-space:normal!important;font-size:calc((100vw - 40px) * 0.44)!important;line-height:.9!important}
+.cl-hero-in img{width:10vw!important;min-width:0!important}
+.cl-proy{padding-top:48px!important;padding-bottom:56px!important}
+.cl-mrow{flex-wrap:wrap;gap:2px 8px!important}
+.cl-mrow>span[aria-hidden]{display:none}
+.cl-mrow>span{flex-basis:100%;order:-1;font-size:11px!important}
+.cl-hdr{padding:8px 14px!important;gap:6px 12px!important}
+.cl-hdr-logo{flex:0 0 auto!important;min-width:0!important}
+.cl-hdr-cta{flex:1 1 auto!important;min-width:0!important}
+.cl-nav{order:3;flex:1 1 100%!important;justify-content:space-between!important;gap:0 10px!important;font-size:13px!important;border-top:1px solid #E2E1F4}
+.cl-nav a{padding:10px 0!important}
+.cl-srv{z-index:5;height:auto!important;min-height:0!important;padding:40px 16px 48px;display:flex;flex-direction:column;gap:28px}
+.cl-srv-title{position:relative!important;z-index:1;left:auto!important;top:auto!important;transform:none!important;padding:0!important;font-size:min(calc((100vw - 32px) * 0.49), 564px)!important}
+.cl-srv-wrap{position:relative!important;z-index:1;left:auto!important;transform:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 8px}
+.cl-srv-f svg{width:64px!important;height:auto}
+.cl-srv-f span{font-size:13px!important}
+.cl-srv-photo{display:none}
+.cl-srv-f{position:relative!important;left:auto!important;right:auto!important;top:auto!important;display:flex;justify-content:center}
+.cl-srv-f button{transform:none!important}
+.cl-srv-bubble{position:fixed!important;left:16px!important;right:16px!important;bottom:16px!important;top:auto!important;width:auto!important;z-index:60}
+.cl-srv-tail{display:none}
+.cl-assist{right:12px!important;top:12px!important}
+.cl-assist-bubble{display:none!important}
+.cl-assist button{width:56px!important}
+.cl-curso-body{padding:88px 22px 32px!important;background:linear-gradient(180deg,rgba(23,22,58,.25),rgba(23,22,58,.6))}
+.cl-curso-title{font-size:clamp(56px,17vw,96px)!important}
+.cl-testi{flex-direction:column;align-items:flex-start!important}
+.cl-testi>img{width:84px!important;margin:0 0 -26px 18px}
+.cl-testi-card,.cl-testi-pill{margin-left:0!important;width:100%;box-sizing:border-box}
+.cl-testi-card{padding:34px 22px 22px!important;border-radius:24px!important}
+.cl-testi-pill{padding:34px 20px 14px!important;border-radius:24px!important}
+.cl-ig-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.cl-ig-hl{flex-wrap:nowrap!important;overflow-x:auto;gap:14px!important;padding-bottom:4px}
+.cl-ig-hl>div{flex:none}
+}
+</style>
 </head>
 <body>
 <div id="app"></div>
@@ -43,17 +82,17 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="font-family: 'Montserrat', sans-serif; color: #17163A; background: #F7F7F7; font-size: 17px; line-height: 1.6">
 
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(247,247,247,0.95); border-bottom: 1px solid #E2E1F4">
-<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center">
-<div style="flex: 1 1 0; min-width: 60px">
+<div class="cl-hdr" style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center">
+<div class="cl-hdr-logo" style="flex: 1 1 0; min-width: 60px">
 <a href="#inicio" aria-label="estudio clericó, ir al inicio" style="display: inline-flex; padding: 4px 0"><img src="/_blob/0ee400474833ed30d7bf0a31880f1977" alt="" style="height: 44px; width: auto; display: block"></a>
 </div>
-<nav aria-label="Principal" style="flex: 0 1 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px clamp(14px, 3vw, 36px); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px">
+<nav aria-label="Principal" class="cl-nav" style="flex: 0 1 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px clamp(14px, 3vw, 36px); font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px">
 <a href="#proyectos" style="color: #17163A; text-decoration: none; padding: 12px 0">Proyectos</a>
 <a href="#servicios" style="color: #17163A; text-decoration: none; padding: 12px 0">Servicios</a>
 <a href="#curso" style="color: #17163A; text-decoration: none; padding: 12px 0">Curso</a>
 <a href="#contacto" style="color: #17163A; text-decoration: none; padding: 12px 0">Consultorías</a>
 </nav>
-<div style="flex: 1 1 0; min-width: 140px; display: flex; justify-content: flex-end">
+<div class="cl-hdr-cta" style="flex: 1 1 0; min-width: 140px; display: flex; justify-content: flex-end">
 <a href="#contacto" style="background: #6DFFA3; color: #5D5BE8; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.2px; padding: 8px 14px; border-radius: 999px; white-space: nowrap">HAGAMOS CHIN CHIN</a>
 </div>
 </div>
@@ -62,9 +101,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <section id="inicio" style="position: relative; background: #5D5BE8; color: #FFFFFF; overflow: hidden">
 <video ref="{{vidRef}}" src="/_blob/6b41fa92b628dba69e03793832d968ee" poster="/_blob/47de79bed4540246edac3cb897bcd2a5" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1)"></video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: #5D5BE8; opacity: 0.78"></div>
-<div style="position: relative; padding: 56px 24px 64px; display: flex; flex-direction: column; align-items: center; gap: 1.4vw">
+<div class="cl-hero-in" style="position: relative; padding: 56px 24px 64px; display: flex; flex-direction: column; align-items: center; gap: 1.4vw">
 <div style="position: relative; width: 100%; max-width: 1200px">
-<h1 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.2855), 342px); line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
+<h1 class="cl-hero-h1" style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.2855), 342px); line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
 <img class="cl-bob" src="/_blob/7de2e8b0d258eb9e6cbfde8cd75ce859" alt="" style="position: absolute; left: 12%; top: 8%; width: 4.2vw; min-width: 32px; --r: -10deg; animation-duration: 5s">
 <img class="cl-bob" src="/_blob/3cf843ec70c9f394c08a1f265095a22c" alt="" style="position: absolute; left: 42%; top: 58%; width: 4.2vw; min-width: 32px; --r: 8deg; animation-duration: 6.5s; animation-delay: -2s">
 <img class="cl-bob" src="/_blob/6df71c476f3cecdf644373cd50170ba8" alt="" style="position: absolute; right: 9%; top: 12%; width: 5.6vw; min-width: 42px; --r: 6deg; animation-duration: 5.5s; animation-delay: -1s">
@@ -74,7 +113,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </section>
 
 
-<section id="proyectos" style="background: #ECEBFF; padding: 96px clamp(10px, 3vw, 24px)">
+<section id="proyectos" class="cl-proy" style="background: #ECEBFF; padding: 96px clamp(10px, 3vw, 24px)">
 <div style="max-width: 1200px; margin: 0 auto; background: #FFFDF5; border-radius: 8px; padding: 14px; box-shadow: 0 20px 50px rgba(46,46,168,0.12); position: relative">
 <div style="border: 2px solid #5D5BE8; outline: 1px solid #5D5BE8; outline-offset: -8px; border-radius: 4px; padding: 104px clamp(14px, 4vw, 48px) 64px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center">
@@ -93,7 +132,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <img src="{{p.cover}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </button>
 <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
-<div style="display: flex; align-items: baseline; gap: 10px">
+<div class="cl-mrow" style="display: flex; align-items: baseline; gap: 10px">
 <h3 style="margin: 0; font-size: 18px; font-weight: 800; line-height: 1.25; letter-spacing: 1.5px; text-transform: uppercase">{{p.name}}</h3>
 <span aria-hidden="true" style="flex: 1; min-width: 20px; border-bottom: 2px dotted #9A97C9; transform: translateY(-4px)"></span>
 <span style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5D5BE8; white-space: nowrap">{{p.tag}}</span>
@@ -109,24 +148,24 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </div>
 </section>
 
-<section id="servicios" aria-label="Servicios" style="position: relative; overflow: hidden; min-height: 520px; height: min(70vw, 860px); background: #1E1B2E; color: #F2EFE8">
+<section id="servicios" aria-label="Servicios" class="cl-srv" style="position: relative; overflow: hidden; min-height: 520px; height: min(70vw, 860px); background: #1E1B2E; color: #F2EFE8">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, #2B2640 0%, #1E1B2E 100%)"></div>
-<h2 style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100%; max-width: 1200px; padding: 0 24px; box-sizing: border-box; margin: 0; text-align: center; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.49), 564px); line-height: 1; white-space: nowrap; text-transform: uppercase; color: #F2EFE8">Servicios</h2>
-<div style="position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 1200px">
-<img class="cl-drift" src="/_blob/cd1aa95c36a34a97f70d840e563f8130" alt="" style="animation: clDrift 7s ease-in-out infinite; --dx: 10px; --dy: -12px; --r: -2deg; position: absolute; left: 5%; top: 18%; width: 10%; aspect-ratio: 1; object-fit: cover">
-<img class="cl-drift" src="/_blob/772fccb57ed7a9167dcd0b5e3f3d20bb" alt="" style="animation: clDrift 8s ease-in-out -2s infinite; --dx: -12px; --dy: 10px; --r: 2deg; position: absolute; right: 4%; top: 15%; width: 11%; aspect-ratio: 1; object-fit: cover">
-<img class="cl-drift" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 35%; top: 58%; width: 9.5%; aspect-ratio: 1; object-fit: cover">
-<img class="cl-drift" src="/_blob/d084647f00c01c76cbc557025549c913" alt="" style="animation: clDrift 7.5s ease-in-out -1s infinite; --dx: -10px; --dy: -10px; --r: -1.5deg; position: absolute; right: 17%; top: 60%; width: 10.5%; aspect-ratio: 1; object-fit: cover">
+<h2 class="cl-srv-title" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100%; max-width: 1200px; padding: 0 24px; box-sizing: border-box; margin: 0; text-align: center; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.49), 564px); line-height: 1; white-space: nowrap; text-transform: uppercase; color: #F2EFE8">Servicios</h2>
+<div class="cl-srv-wrap" style="position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 1200px">
+<img class="cl-drift cl-srv-photo" src="/_blob/cd1aa95c36a34a97f70d840e563f8130" alt="" style="animation: clDrift 7s ease-in-out infinite; --dx: 10px; --dy: -12px; --r: -2deg; position: absolute; left: 6%; top: 20%; width: 7%; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift cl-srv-photo" src="/_blob/772fccb57ed7a9167dcd0b5e3f3d20bb" alt="" style="animation: clDrift 8s ease-in-out -2s infinite; --dx: -12px; --dy: 10px; --r: 2deg; position: absolute; right: 5%; top: 17%; width: 8%; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift cl-srv-photo" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 36%; top: 60%; width: 7%; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift cl-srv-photo" src="/_blob/d084647f00c01c76cbc557025549c913" alt="" style="animation: clDrift 7.5s ease-in-out -1s infinite; --dx: -10px; --dy: -10px; --r: -1.5deg; position: absolute; right: 18%; top: 62%; width: 7.5%; aspect-ratio: 1; object-fit: cover">
 
 <sc-for list="{{folders}}" as="f" hint-placeholder-count="6">
-<div style="{{f.wrapStyle}}">
+<div class="cl-srv-f" style="{{f.wrapStyle}}">
 <button onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" aria-expanded="{{f.pressed}}" style="{{f.style}}">
 <svg viewBox="0 0 120 84" aria-hidden="true" style="width: clamp(42px, 6.3vw, 76px); height: auto"><path d="M10 22 Q4 22 4 28 L4 74 Q4 80 10 80 L110 80 Q116 80 116 74 L116 12 Q116 6 110 6 L74 6 Q69 6 67 10 L61 19 Q59 22 54 22 Z" fill="#6DFFA3" stroke="#111111" stroke-width="3" stroke-linejoin="round"></path></svg>
 <span style="font-weight: 800; font-size: clamp(10px, 1.1vw, 14px); line-height: 1.2; color: #FFFFFF; white-space: nowrap; background: rgba(93,91,232,0.78); padding: 5px 14px; border-radius: 999px">{{f.title}}</span>
 </button>
 <sc-if value="{{f.isOpen}}" hint-placeholder-val="{{ false }}">
-<div role="status" style="{{f.bubbleStyle}}">
-<span aria-hidden="true" style="{{f.tailStyle}}"></span>
+<div role="status" class="cl-srv-bubble" style="{{f.bubbleStyle}}">
+<span aria-hidden="true" class="cl-srv-tail" style="{{f.tailStyle}}"></span>
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-family: 'Aston', cursive; font-size: 34px; line-height: 1.3; color: #5D5BE8">{{f.title}}</span><button onClick="{{f.close}}" aria-label="Cerrar" style="width: 36px; height: 36px; flex: none; border-radius: 50%; border: none; background: #ECEBFF; color: #17163A; font-size: 14px; cursor: pointer">✕</button></div>
 <p style="margin: 0; font-size: 15px; line-height: 1.5">{{f.desc}}</p>
 <a href="#contacto" style="font-weight: 800; font-size: 14px">PEDILO EN LA COMANDA →</a>
@@ -143,9 +182,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="position: relative; background-color: #17163A; color: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-wrap: wrap; min-height: 720px">
 <video ref="{{vidRef}}" src="/_blob/ce7c0edb43f99f9a379de838df6b4d4c" poster="/_blob/874e0acb7fd2ed33891239a615f5dece" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(23,22,58,0.82) 0%, rgba(23,22,58,0.6) 40%, rgba(23,22,58,0.1) 70%)"></div>
-<div style="position: absolute; z-index: 2; right: 3%; top: 6%; display: flex; justify-content: flex-end">
+<div class="cl-assist" style="position: absolute; z-index: 2; right: 3%; top: 6%; display: flex; justify-content: flex-end">
 <div style="display: flex; align-items: flex-end; gap: 12px">
-<div role="status" aria-live="polite" style="position: relative; max-width: 210px; margin-bottom: 46px; background: #FFFDF5; color: #17163A; border: 2px solid #5D5BE8; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 12px 28px rgba(0,0,0,0.3)">
+<div role="status" aria-live="polite" class="cl-assist-bubble" style="position: relative; max-width: 210px; margin-bottom: 46px; background: #FFFDF5; color: #17163A; border: 2px solid #5D5BE8; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 12px 28px rgba(0,0,0,0.3)">
 <span style="font-size: 12.5px; font-weight: 700; line-height: 1.4">{{tip}}</span>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center">
 <button onClick="{{nextTip}}" style="background: #ECEBFF; color: #5D5BE8; border: none; border-radius: 999px; padding: 4px 10px; min-height: 28px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 10.5px; letter-spacing: 0.2px; cursor: pointer">OTRO CONSEJO</button>
@@ -158,9 +197,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </button>
 </div>
 </div>
-<div style="position: relative; z-index: 1; flex: 0 1 560px; min-width: 0; padding: 56px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; text-shadow: 0 1px 10px rgba(10,10,40,0.35)">
+<div class="cl-curso-body" style="position: relative; z-index: 1; flex: 0 1 560px; min-width: 0; padding: 56px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; text-shadow: 0 1px 10px rgba(10,10,40,0.35)">
 <span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px; letter-spacing: 2px; color: #6DFFA3">CURSO ONLINE</span>
-<h2 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(72px, 8vw, 116px); line-height: 1.04; text-transform: uppercase; color: #FFFFFF">Comandá tu<br>creatividad</h2>
+<h2 class="cl-curso-title" style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(72px, 8vw, 116px); line-height: 1.04; text-transform: uppercase; color: #FFFFFF">Comandá tu<br>creatividad</h2>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Crear una base sólida para tu marca</li>
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Aprender a usar Canva y CapCut</li>
@@ -210,16 +249,16 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <p style="margin: 0; font-size: 16px; color: #4A4870">Lo que nos dicen los clientes después de cada proyecto.</p>
 </div>
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<figure class="cl-drift" style="animation: clDrift 7s ease-in-out infinite; --dx: 6px; --dy: -8px; --r: -0.6deg; margin: 0; display: flex; align-items: center">
+<figure class="cl-drift cl-testi" style="animation: clDrift 7s ease-in-out infinite; --dx: 6px; --dy: -8px; --r: -0.6deg; margin: 0; display: flex; align-items: center">
 <img src="/_blob/1237419ae04e10e519335c8744968740" alt="Logo de Estudio Kiva" style="position: relative; z-index: 2; flex: none; width: clamp(84px, 9vw, 124px); height: auto">
-<div style="flex: 1; min-width: 0; margin-left: -40px; background: #6564F2; color: #FFFFFF; border-radius: 32px; padding: 24px 28px 24px 56px; display: flex; flex-direction: column; gap: 10px">
+<div class="cl-testi-card" style="flex: 1; min-width: 0; margin-left: -40px; background: #6564F2; color: #FFFFFF; border-radius: 32px; padding: 24px 28px 24px 56px; display: flex; flex-direction: column; gap: 10px">
 <blockquote style="margin: 0; font-size: 14.5px; line-height: 1.55; font-weight: 500">“Una profesional del carajo. No solo por el resultado, sino por la capacidad de entender y transmitir exactamente lo que queríamos comunicar con Estudio KIVA. Lograste llevar una identidad y plasmarla en el manual de marca de una manera que nos representa muchísimo. Fue un placer trabajar con vos. 🤍”</blockquote>
 <figcaption style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #6DFFA3">Lu · Dueña de Estudio Kiva</figcaption>
 </div>
 </figure>
-<figure class="cl-drift" style="animation: clDrift 8s ease-in-out -3s infinite; --dx: -6px; --dy: 8px; --r: 0.6deg; margin: 0; display: flex; align-items: center">
+<figure class="cl-drift cl-testi" style="animation: clDrift 8s ease-in-out -3s infinite; --dx: -6px; --dy: 8px; --r: 0.6deg; margin: 0; display: flex; align-items: center">
 <img src="/_blob/5b980c80b7c27ebdcafeb2b5a1ba8ed1" alt="Yuyito, personaje de Senderos" style="position: relative; z-index: 2; flex: none; width: clamp(80px, 8.5vw, 116px); height: auto">
-<div style="flex: 1; min-width: 0; margin-left: -46px; background: #BEBAFF; border-radius: 999px; padding: 14px 30px 12px 62px; display: flex; flex-direction: column; gap: 4px">
+<div class="cl-testi-pill" style="flex: 1; min-width: 0; margin-left: -46px; background: #BEBAFF; border-radius: 999px; padding: 14px 30px 12px 62px; display: flex; flex-direction: column; gap: 4px">
 <audio ref="{{audRef}}" src="/_blob/fcd579c57007816a1e2ff7beaab1f758" preload="metadata"></audio>
 <div style="display: flex; align-items: center; gap: 14px">
 <button onClick="{{aToggle}}" aria-label="{{aAria}}" style="width: 44px; height: 44px; flex: none; border: none; border-radius: 50%; background: #5D5BE8; color: #FFFFFF; font-size: 15px; cursor: pointer">{{aIcon}}</button>
@@ -299,13 +338,13 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </div>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px 28px">
+<div class="cl-ig-hl" style="display: flex; flex-wrap: wrap; gap: 16px 28px">
 <sc-for list="{{igHl}}" as="h" hint-placeholder-count="5">
 <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; color: #17163A; font-size: 13px; font-weight: 700">
 <span style="width: 78px; height: 78px; border-radius: 50%; padding: 3px; border: 2px solid #E2E1F4; box-sizing: border-box"><img src="{{h.img}}" alt="" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block"></span>{{h.label}}</div>
 </sc-for>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 6px">
+<div class="cl-ig-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 6px">
 <sc-for list="{{igPosts}}" as="g" hint-placeholder-count="4">
 <div style="display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 6px; background: #ECEBFF">
 <img src="{{g.img}}" alt="{{g.name}}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
@@ -401,7 +440,7 @@ class Component extends DCLogic {
       { title: 'Branding', desc: 'La identidad completa de tu marca: estrategia, nombre, logo, paleta, tipografías y aplicaciones.', pos: 'left: 25%; top: 21%', side: 'r', vert: 't' },
       { title: 'Rebranding', desc: 'Repensamos tu marca desde la raíz cuando ya no te representa.', pos: 'left: 60%; top: 30%', side: 'l', vert: 't' },
       { title: 'Restyling', desc: 'Actualizamos tu identidad sin perder lo que la gente ya reconoce.', pos: 'left: 6%; top: 50%', side: 'r', vert: 't' },
-      { title: 'Elementos gráficos', desc: 'Ilustraciones, íconos, patrones y stickers propios para tu marca.', pos: 'left: 48%; top: 66%', side: 'r', vert: 'b' },
+      { title: 'Toolkits', desc: 'Kits de elementos gráficos para tu marca: ilustraciones, íconos, patrones y stickers propios.', pos: 'left: 48%; top: 66%', side: 'r', vert: 'b' },
       { title: 'Contenido', desc: 'Ideas, guiones, piezas y calendario para tus redes.', pos: 'right: 3%; top: 40%', side: 'l', vert: 't' },
       { title: 'Filmación', desc: 'Grabamos y editamos videos para tu marca, del guion al corte final.', pos: 'left: 22%; top: 70%', side: 'r', vert: 'b' }
     ];
