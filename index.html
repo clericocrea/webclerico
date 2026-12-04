@@ -38,33 +38,60 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <style>html{scroll-behavior:smooth}</style>
 <style>
 @media (max-width: 720px){
-.cl-hero-in{padding:72px 20px 80px!important}
-.cl-hero-h1{white-space:normal!important;font-size:calc((100vw - 40px) * 0.44)!important;line-height:.9!important}
-.cl-hero-in img{width:10vw!important;min-width:0!important}
+.cl-hero-in{padding:64px 20px 72px!important}
+.cl-hero-h1{white-space:normal!important;font-size:calc((100vw - 40px) * 0.42)!important;line-height:1.1!important}
+.cl-hero-in img{width:7vw!important;min-width:0!important}
+.cl-hero-in .cl-copa{left:26%!important;top:62%!important}
+.cl-olive{left:12%!important;top:22%!important;width:16px!important;min-width:0!important}
+.cl-hdr{padding:8px 14px!important;gap:6px 12px!important}
+.cl-hdr-logo{flex:0 0 auto!important;min-width:0!important}
+.cl-hdr-logo img,.cl-hdr-logo svg{height:30px!important;width:auto!important}
+.cl-hdr-cta{flex:1 1 auto!important;min-width:0!important}
+.cl-cta{font-size:10px!important;padding:6px 11px!important}
+.cl-nav{order:3;flex:1 1 100%!important;justify-content:space-between!important;gap:0 10px!important;font-size:13px!important;border-top:1px solid #E2E1F4}
+.cl-nav a{padding:8px 0!important}
 .cl-proy{padding-top:48px!important;padding-bottom:56px!important}
+.cl-menu-title{font-size:56px!important;line-height:1.25!important}
+.cl-mitem{flex-direction:column;gap:12px!important}
+.cl-mitem>.cl-card{width:100%!important;border-radius:10px!important}
 .cl-mrow{flex-wrap:wrap;gap:2px 8px!important}
 .cl-mrow>span[aria-hidden]{display:none}
 .cl-mrow>span{flex-basis:100%;order:-1;font-size:11px!important}
-.cl-hdr{padding:8px 14px!important;gap:6px 12px!important}
-.cl-hdr-logo{flex:0 0 auto!important;min-width:0!important}
-.cl-hdr-cta{flex:1 1 auto!important;min-width:0!important}
-.cl-nav{order:3;flex:1 1 100%!important;justify-content:space-between!important;gap:0 10px!important;font-size:13px!important;border-top:1px solid #E2E1F4}
-.cl-nav a{padding:10px 0!important}
-.cl-srv{z-index:5;height:auto!important;min-height:0!important;padding:40px 16px 48px;display:flex;flex-direction:column;gap:28px}
-.cl-srv-title{position:relative!important;z-index:1;left:auto!important;top:auto!important;transform:none!important;padding:0!important;font-size:min(calc((100vw - 32px) * 0.49), 564px)!important}
-.cl-srv-wrap{position:relative!important;z-index:1;left:auto!important;transform:none!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 8px}
-.cl-srv-f svg{width:64px!important;height:auto}
-.cl-srv-f span{font-size:13px!important}
-.cl-srv-photo{display:none}
-.cl-srv-f{position:relative!important;left:auto!important;right:auto!important;top:auto!important;display:flex;justify-content:center}
-.cl-srv-f button{transform:none!important}
+.cl-dot{display:none}
+.cl-pedi{display:block;margin-top:2px}
+.cl-srv{z-index:5;height:440px!important;min-height:0!important}
+.cl-srv-photo{width:15vw!important;right:auto!important}
+.cl-srv-wrap>img:nth-of-type(1){left:4%!important;top:7%!important}
+.cl-srv-wrap>img:nth-of-type(2){left:81%!important;top:5%!important}
+.cl-srv-wrap>img:nth-of-type(3){left:36%!important;top:64%!important}
+.cl-srv-wrap>img:nth-of-type(4){left:80%!important;top:70%!important}
+.cl-srv-wrap>div:nth-of-type(1){left:30%!important;top:5%!important;right:auto!important}
+.cl-srv-wrap>div:nth-of-type(2){left:58%!important;top:27%!important;right:auto!important}
+.cl-srv-wrap>div:nth-of-type(3){left:3%!important;top:45%!important;right:auto!important}
+.cl-srv-wrap>div:nth-of-type(4){left:54%!important;top:80%!important;right:auto!important}
+.cl-srv-wrap>div:nth-of-type(5){left:66%!important;top:52%!important;right:auto!important}
+.cl-srv-wrap>div:nth-of-type(6){left:10%!important;top:78%!important;right:auto!important}
+.cl-srv-f>button>svg{width:50px!important;height:auto}
+.cl-srv-f>button>span{font-size:12.5px!important}
 .cl-srv-bubble{position:fixed!important;left:16px!important;right:16px!important;bottom:16px!important;top:auto!important;width:auto!important;z-index:60}
 .cl-srv-tail{display:none}
-.cl-assist{right:12px!important;top:12px!important}
-.cl-assist-bubble{display:none!important}
-.cl-assist button{width:56px!important}
-.cl-curso-body{padding:88px 22px 32px!important;background:linear-gradient(180deg,rgba(23,22,58,.25),rgba(23,22,58,.6))}
-.cl-curso-title{font-size:clamp(56px,17vw,96px)!important}
+.cl-assist{display:none!important}
+.cl-curso-card{min-height:600px!important;border-radius:28px!important}
+.cl-curso-body{padding:40px 22px!important;gap:12px!important;justify-content:center;background:linear-gradient(180deg,rgba(23,22,58,.25),rgba(23,22,58,.6))}
+.cl-curso-title{font-size:clamp(48px,14vw,80px)!important}
+.cl-price{font-size:44px!important}
+.cl-curso-btn{font-size:11.5px!important;padding:9px 18px!important}
+.cl-chairs{max-width:72%!important;margin:0 auto}
+.cl-srv-bubble{padding:12px 14px 14px!important;gap:2px!important;border-radius:16px!important}
+.cl-srv-bubble *{font-size:12.5px!important}
+.cl-srv-bubble span[style*="Aston"]{font-size:24px!important}
+.cl-srv-bubble button{width:28px!important;height:28px!important}
+.cl-curso-ul{font-size:12.5px!important;gap:5px!important}
+.cl-alum-title{font-size:calc((100vw - 48px) * 0.079)!important;white-space:nowrap}
+.cl-alum-nav{gap:8px!important}
+.cl-alum-nav button{width:38px!important;height:38px!important;font-size:16px!important}
+.cl-alum-nav span{font-size:12px!important;min-width:34px!important}
+.cl-marca{font-size:calc((100vw - 48px) * 0.07)!important;white-space:nowrap}
 .cl-testi{flex-direction:column;align-items:flex-start!important}
 .cl-testi>img{width:84px!important;margin:0 0 -26px 18px}
 .cl-testi-card,.cl-testi-pill{margin-left:0!important;width:100%;box-sizing:border-box}
@@ -73,6 +100,10 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 .cl-ig-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .cl-ig-hl{flex-wrap:nowrap!important;overflow-x:auto;gap:14px!important;padding-bottom:4px}
 .cl-ig-hl>div{flex:none}
+.cl-foot-in{padding:14px 16px 12px!important;gap:2px 16px!important;justify-content:center!important;text-align:center}
+.cl-foot-in>div,.cl-foot-in>nav{gap:0 14px!important;font-size:12px!important;justify-content:center;flex-basis:100%}
+.cl-foot-in a{padding:4px 0!important}
+.cl-foot-in>span{font-size:11px!important;flex-basis:100%;margin-top:4px}
 }
 </style>
 </head>
@@ -93,7 +124,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <a href="#contacto" style="color: #17163A; text-decoration: none; padding: 12px 0">Consultorías</a>
 </nav>
 <div class="cl-hdr-cta" style="flex: 1 1 0; min-width: 140px; display: flex; justify-content: flex-end">
-<a href="#contacto" style="background: #6DFFA3; color: #5D5BE8; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.2px; padding: 8px 14px; border-radius: 999px; white-space: nowrap">HAGAMOS CHIN CHIN</a>
+<a href="#contacto" class="cl-cta" style="background: #6DFFA3; color: #5D5BE8; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.2px; padding: 8px 14px; border-radius: 999px; white-space: nowrap">HAGAMOS CHIN CHIN</a>
 </div>
 </div>
 </header>
@@ -105,9 +136,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="position: relative; width: 100%; max-width: 1200px">
 <h1 class="cl-hero-h1" style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: min(calc((100vw - 48px) * 0.2855), 342px); line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
 <img class="cl-bob" src="/_blob/7de2e8b0d258eb9e6cbfde8cd75ce859" alt="" style="position: absolute; left: 12%; top: 8%; width: 4.2vw; min-width: 32px; --r: -10deg; animation-duration: 5s">
-<img class="cl-bob" src="/_blob/3cf843ec70c9f394c08a1f265095a22c" alt="" style="position: absolute; left: 42%; top: 58%; width: 4.2vw; min-width: 32px; --r: 8deg; animation-duration: 6.5s; animation-delay: -2s">
+<img class="cl-bob cl-copa" src="/_blob/3cf843ec70c9f394c08a1f265095a22c" alt="" style="position: absolute; left: 42%; top: 58%; width: 4.2vw; min-width: 32px; --r: 8deg; animation-duration: 6.5s; animation-delay: -2s">
 <img class="cl-bob" src="/_blob/6df71c476f3cecdf644373cd50170ba8" alt="" style="position: absolute; right: 9%; top: 12%; width: 5.6vw; min-width: 42px; --r: 6deg; animation-duration: 5.5s; animation-delay: -1s">
-<img class="cl-bob" src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; right: 27%; bottom: 6%; width: 3.6vw; min-width: 28px; --r: 14deg; animation-duration: 6s; animation-delay: -4s">
+<img class="cl-bob cl-hol" src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; right: 27%; bottom: 6%; width: 3.6vw; min-width: 28px; --r: 14deg; animation-duration: 6s; animation-delay: -4s">
 </div>
 </div>
 </section>
@@ -118,8 +149,8 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="border: 2px solid #5D5BE8; outline: 1px solid #5D5BE8; outline-offset: -8px; border-radius: 4px; padding: 104px clamp(14px, 4vw, 48px) 64px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center">
 <div style="position: relative; display: inline-block">
-<h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(72px, 9vw, 132px); line-height: 1.3; color: #6563F0">Menú de ideas</h2>
-<img src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; left: 7%; top: 18%; width: 3.8%; min-width: 20px">
+<h2 class="cl-menu-title" style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(72px, 9vw, 132px); line-height: 1.3; color: #6563F0">Menú de ideas</h2>
+<img class="cl-olive" src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; left: 7%; top: 18%; width: 3.8%; min-width: 20px">
 </div>
 
 </div>
@@ -127,7 +158,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div aria-hidden="true" style="display: flex; align-items: center; gap: 14px; margin: 20px auto 44px; max-width: 520px; color: #5D5BE8; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 3px; text-transform: uppercase"><span style="flex: 1; border-top: 1px solid #B9B7E0"></span>Platos de la casa<span style="flex: 1; border-top: 1px solid #B9B7E0"></span></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(440px, 100%), 1fr)); gap: 40px 64px">
 <sc-for list="{{shown}}" as="p" hint-placeholder-count="6">
-<article style="display: flex; gap: 20px; align-items: flex-start">
+<article class="cl-mitem" style="display: flex; gap: 20px; align-items: flex-start">
 <button class="cl-card" onClick="{{p.open}}" aria-label="Ver proyecto completo: {{p.name}}" style="flex: none; width: clamp(84px, 22vw, 150px); aspect-ratio: 16 / 10.5; padding: 0; border: none; border-radius: 8px; overflow: hidden; background: #6DFFA3; cursor: zoom-in">
 <img src="{{p.cover}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </button>
@@ -143,7 +174,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </article>
 </sc-for>
 </div>
-<p style="margin: 56px 0 0; text-align: center; font-family: 'Montserrat', sans-serif; font-style: italic; font-weight: 500; font-size: 15px; color: #4A4870">Consulte por platos fuera de carta · <a href="#contacto" style="font-style: italic; font-weight: 700">pedí tu comanda</a></p>
+<p style="margin: 56px 0 0; text-align: center; font-family: 'Montserrat', sans-serif; font-style: italic; font-weight: 500; font-size: 15px; color: #4A4870">Consulte por platos fuera de carta<span class="cl-dot"> · </span><a href="#contacto" class="cl-pedi" style="font-style: italic; font-weight: 700; white-space: nowrap">pedí tu comanda</a></p>
 </div>
 </div>
 </section>
@@ -179,7 +210,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <section id="curso">
 <div style="position: relative">
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
-<div style="position: relative; background-color: #17163A; color: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-wrap: wrap; min-height: 720px">
+<div class="cl-curso-card" style="position: relative; background-color: #17163A; color: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-wrap: wrap; min-height: 720px">
 <video ref="{{vidRef}}" src="/_blob/ce7c0edb43f99f9a379de838df6b4d4c" poster="/_blob/874e0acb7fd2ed33891239a615f5dece" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(23,22,58,0.82) 0%, rgba(23,22,58,0.6) 40%, rgba(23,22,58,0.1) 70%)"></div>
 <div class="cl-assist" style="position: absolute; z-index: 2; right: 3%; top: 6%; display: flex; justify-content: flex-end">
@@ -200,7 +231,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div class="cl-curso-body" style="position: relative; z-index: 1; flex: 0 1 560px; min-width: 0; padding: 56px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; text-shadow: 0 1px 10px rgba(10,10,40,0.35)">
 <span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px; letter-spacing: 2px; color: #6DFFA3">CURSO ONLINE</span>
 <h2 class="cl-curso-title" style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(72px, 8vw, 116px); line-height: 1.04; text-transform: uppercase; color: #FFFFFF">Comandá tu<br>creatividad</h2>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
+<ul class="cl-curso-ul" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Crear una base sólida para tu marca</li>
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Aprender a usar Canva y CapCut</li>
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Organizar tu contenido y escribir guiones</li>
@@ -208,9 +239,9 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>PDFs, landings de trabajo y calendario de contenido</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: baseline">
-<span style="font-family: 'Groot', sans-serif; font-size: 64px; line-height: 1.04; color: #6DFFA3">$60.000</span>
+<span class="cl-price" style="font-family: 'Groot', sans-serif; font-size: 64px; line-height: 1.04; color: #6DFFA3">$60.000</span>
 </div>
-<a href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 13px; letter-spacing: 0.2px; padding: 11px 22px; border-radius: 999px; text-shadow: none">QUIERO EL CURSO</a>
+<a class="cl-curso-btn" href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 13px; letter-spacing: 0.2px; padding: 11px 22px; border-radius: 999px; text-shadow: none">QUIERO EL CURSO</a>
 </div>
 </div>
 </div>
@@ -218,8 +249,8 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px">
 
 <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; margin: 72px 0 24px">
-<h3 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.3; color: #5D5BE8">Lo que dicen los alumnos</h3>
-<div style="display: flex; align-items: center; gap: 12px">
+<h3 class="cl-alum-title" style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.3; color: #5D5BE8">Lo que dicen los alumnos</h3>
+<div class="cl-alum-nav" style="display: flex; align-items: center; gap: 12px">
 <button onClick="{{tPrev}}" aria-label="Testimonios anteriores" style="width: 52px; height: 52px; border-radius: 50%; border: 2px solid #5D5BE8; background: transparent; color: #5D5BE8; font-size: 22px; cursor: pointer">←</button>
 <span style="font-family: 'Space Mono', monospace; font-size: 14px; color: #5D5BE8; min-width: 44px; text-align: center">{{tLabel}}</span>
 <button onClick="{{tNext}}" aria-label="Testimonios siguientes" style="width: 52px; height: 52px; border-radius: 50%; border: none; background: #5D5BE8; color: #FFFFFF; font-size: 22px; cursor: pointer">→</button>
@@ -245,7 +276,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <section aria-label="Testimonios de clientes" style="background: #ECEBFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
 <div style="flex: 1 1 300px; max-width: 400px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 4.6vw, 70px); line-height: 1.3; color: #5D5BE8">Marca lista, corazón contento</h2>
+<h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 4.6vw, 70px); line-height: 1.3; color: #5D5BE8" class="cl-marca">Marca lista, corazón contento</h2>
 <p style="margin: 0; font-size: 16px; color: #4A4870">Lo que nos dicen los clientes después de cada proyecto.</p>
 </div>
 <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
@@ -281,7 +312,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; color: #6DFFA3">Consultorías</span>
 <h2 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(120px, 23.5vw, 340px); line-height: 1; white-space: nowrap; text-transform: uppercase">Chinchin</h2>
 <p style="margin: 0; max-width: 460px; font-size: 18px; color: #ECEBFF">Revisamos tu marca, ordenamos ideas y armamos juntos el próximo paso. Mandanos tu comanda y te respondemos.</p>
-<div role="img" aria-label="Dos sillas y una mesa menta con una jarra de clericó" style="position: relative; width: 100%; max-width: 480px">
+<div role="img" aria-label="Dos sillas y una mesa menta con una jarra de clericó" class="cl-chairs" style="position: relative; width: 100%; max-width: 480px">
 <img src="/_blob/4c1dafb288f616efa9ec78b87b338e68" alt="" style="width: 100%; height: auto; display: block">
 <img class="cl-drift" src="/_blob/1c3d6f78adefa9995445bedfd23c2746" alt="" style="animation: clDrift 3.2s ease-in-out infinite; --dx: -2px; --dy: 4px; --r: -10deg; position: absolute; left: 48.15%; top: 25.38%; width: 7.61%">
 <img class="cl-drift" src="/_blob/6d195893edb074b58bff3928aa3bfd14" alt="" style="animation: clDrift 3.8s ease-in-out -1s infinite; --dx: 3px; --dy: -4px; --r: 7deg; position: absolute; left: 39.94%; top: 27.62%; width: 8.21%">
@@ -356,8 +387,8 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </div>
 </section>
 
-<footer style="background: #5D5BE8; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
+<footer class="cl-foot" style="background: #5D5BE8; color: #FFFFFF">
+<div class="cl-foot-in" style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; font-weight: 700; font-size: 14px">
 <a href="mailto:clericocrea@gmail.com" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">clericocrea@gmail.com</a>
 <a href="https://www.instagram.com/estudio.clerico/" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; text-decoration: none; padding: 10px 0"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>@estudio.clerico</a>
