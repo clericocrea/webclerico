@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>estudio clericó · Brindando ideas</title>
+<meta name="description" content="Estudio creativo de branding, rebranding, contenido, filmación, consultorías y el curso online Comandá tu creatividad.">
+<meta property="og:title" content="estudio clericó · Brindando ideas">
+<meta property="og:description" content="Branding, contenido, consultorías y cursos. Pedí tu comanda.">
+<meta property="og:image" content="assets/cover-01.jpg">
+<link rel="icon" type="image/png" href="assets/logo-o.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;0,800;1,500;1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Aston';src:url(assets/AstonScript.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'MontEBI';src:url(assets/Montserrat-ExtraBoldItalic.ttf) format('truetype');font-display:swap}
+@font-face{font-family:'Groot';src:url(assets/ArtGrootfontein.otf) format('opentype');font-display:swap}
+body{margin:0;background:#F7F7F7}
+a{color:#5D5BE8}a:hover{color:#2E2EA8}
+input,textarea{font:inherit}
+input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid #2E2EA8;outline-offset:2px}
+@keyframes clMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes clBob{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(var(--r,0deg))}}
+.cl-track{animation:clMarquee 40s linear infinite}
+.cl-bob{animation:clBob 6s ease-in-out infinite}
+.cl-card{transition:transform .25s ease, box-shadow .25s ease}
+.cl-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(46,46,168,0.14)}
+.cl-sky{animation:clSky 60s linear infinite}
+@keyframes clSky{from{background-position:0 0}to{background-position:-1200px 0}}
+@keyframes clDrift{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+@keyframes clBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.1)}}
+.cl-blink{animation:clBlink 4s infinite;transform-box:fill-box;transform-origin:center}
+.cl-pages{transition:transform .6s cubic-bezier(.6,0,.2,1)}
+.cl-check{accent-color:#5D5BE8;width:18px;height:18px}
+@media (prefers-reduced-motion: reduce){.cl-drift{animation:none!important}}
+@media (prefers-reduced-motion: reduce){.cl-blink,.cl-sky,.cl-track,.cl-bob,.cl-card{animation:none;transition:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="font-family: 'Montserrat', sans-serif; color: #17163A; background: #F7F7F7; font-size: 17px; line-height: 1.6">
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,247,247,0.95); border-bottom: 1px solid #E2E1F4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center">
+<div style="flex: 1 1 0; min-width: 60px">
+<a href="#inicio" aria-label="estudio clericó, ir al inicio" style="display: inline-flex; padding: 4px 0"><img src="/_blob/0ee400474833ed30d7bf0a31880f1977" alt="" style="height: 44px; width: auto; display: block"></a>
+</div>
+<nav aria-label="Principal" style="flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 36px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px">
+<a href="#proyectos" style="color: #17163A; text-decoration: none; padding: 12px 0">Proyectos</a>
+<a href="#servicios" style="color: #17163A; text-decoration: none; padding: 12px 0">Servicios</a>
+<a href="#curso" style="color: #17163A; text-decoration: none; padding: 12px 0">Curso</a>
+<a href="#contacto" style="color: #17163A; text-decoration: none; padding: 12px 0">Consultorías</a>
+</nav>
+<div style="flex: 1 1 0; min-width: 140px; display: flex; justify-content: flex-end">
+<a href="#contacto" style="background: #6DFFA3; color: #5D5BE8; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.2px; padding: 8px 14px; border-radius: 999px; white-space: nowrap">HAGAMOS CHIN CHIN</a>
+</div>
+</div>
+</header>
+
+<section id="inicio" style="position: relative; background: #5D5BE8; color: #FFFFFF; overflow: hidden">
+<video ref="{{vidRef}}" src="/_blob/6b41fa92b628dba69e03793832d968ee" poster="/_blob/47de79bed4540246edac3cb897bcd2a5" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1)"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: #5D5BE8; opacity: 0.78"></div>
+<div style="position: relative; padding: 4vw 2vw 3.6vw; display: flex; flex-direction: column; align-items: center; gap: 1.4vw">
+<div style="position: relative">
+<h1 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: 26.8vw; line-height: 1.02; white-space: nowrap; text-transform: uppercase; text-align: center">Brindando ideas</h1>
+<img class="cl-bob" src="/_blob/7de2e8b0d258eb9e6cbfde8cd75ce859" alt="" style="position: absolute; left: 12%; top: 8%; width: 4.2vw; min-width: 32px; --r: -10deg; animation-duration: 5s">
+<img class="cl-bob" src="/_blob/3cf843ec70c9f394c08a1f265095a22c" alt="" style="position: absolute; left: 42%; top: 58%; width: 4.2vw; min-width: 32px; --r: 8deg; animation-duration: 6.5s; animation-delay: -2s">
+<img class="cl-bob" src="/_blob/6df71c476f3cecdf644373cd50170ba8" alt="" style="position: absolute; right: 9%; top: 12%; width: 5.6vw; min-width: 42px; --r: 6deg; animation-duration: 5.5s; animation-delay: -1s">
+<img class="cl-bob" src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; right: 27%; bottom: 6%; width: 3.6vw; min-width: 28px; --r: 14deg; animation-duration: 6s; animation-delay: -4s">
+</div>
+</div>
+</section>
+
+
+<section id="proyectos" style="background: #ECEBFF; padding: 96px 24px">
+<div style="max-width: 1200px; margin: 0 auto; background: #FFFDF5; border-radius: 8px; padding: 14px; box-shadow: 0 20px 50px rgba(46,46,168,0.12); position: relative">
+<div style="border: 2px solid #5D5BE8; outline: 1px solid #5D5BE8; outline-offset: -8px; border-radius: 4px; padding: 104px 48px 64px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center">
+<div style="position: relative; display: inline-block">
+<h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(72px, 9vw, 132px); line-height: 1.3; color: #6563F0">Menú de ideas</h2>
+<img src="/_blob/8a733ff438629da8f6b3b263adad46b9" alt="" style="position: absolute; left: 7%; top: 18%; width: 3.8%; min-width: 20px">
+</div>
+
+</div>
+
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 14px; margin: 20px auto 44px; max-width: 520px; color: #5D5BE8; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 3px; text-transform: uppercase"><span style="flex: 1; border-top: 1px solid #B9B7E0"></span>Platos de la casa<span style="flex: 1; border-top: 1px solid #B9B7E0"></span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: 40px 64px">
+<sc-for list="{{shown}}" as="p" hint-placeholder-count="6">
+<article style="display: flex; gap: 20px; align-items: flex-start">
+<button class="cl-card" onClick="{{p.open}}" aria-label="Ver proyecto completo: {{p.name}}" style="flex: none; width: 150px; aspect-ratio: 16 / 10.5; padding: 0; border: none; border-radius: 8px; overflow: hidden; background: #6DFFA3; cursor: zoom-in">
+<img src="{{p.cover}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: baseline; gap: 10px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 800; line-height: 1.25; letter-spacing: 1.5px; text-transform: uppercase">{{p.name}}</h3>
+<span aria-hidden="true" style="flex: 1; min-width: 20px; border-bottom: 2px dotted #9A97C9; transform: translateY(-4px)"></span>
+<span style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5D5BE8; white-space: nowrap">{{p.tag}}</span>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A4870; font-style: italic">{{p.what}}</p>
+<button onClick="{{p.open}}" style="align-self: flex-start; background: transparent; border: none; padding: 6px 0; cursor: pointer; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 13px; color: #5D5BE8">VER PROYECTO →</button>
+</div>
+</article>
+</sc-for>
+</div>
+<p style="margin: 56px 0 0; text-align: center; font-family: 'Montserrat', sans-serif; font-style: italic; font-weight: 500; font-size: 15px; color: #4A4870">Consulte por platos fuera de carta · <a href="#contacto" style="font-style: italic; font-weight: 700">pedí tu comanda</a></p>
+</div>
+</div>
+</section>
+
+<section id="servicios" aria-label="Servicios" style="position: relative; overflow: hidden; min-height: 1000px; height: 70vw; background: #1E1B2E; color: #F2EFE8">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, #2B2640 0%, #1E1B2E 100%)"></div>
+<h2 style="position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); margin: 0; text-align: center; font-family: 'Groot', sans-serif; font-weight: 400; font-size: 46vw; line-height: 1; white-space: nowrap; text-transform: uppercase; color: #F2EFE8">Servicios</h2>
+<img class="cl-drift" src="/_blob/cd1aa95c36a34a97f70d840e563f8130" alt="" style="animation: clDrift 7s ease-in-out infinite; --dx: 10px; --dy: -12px; --r: -2deg; position: absolute; left: 7%; top: 16%; width: 9.5%; max-width: 190px; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift" src="/_blob/772fccb57ed7a9167dcd0b5e3f3d20bb" alt="" style="animation: clDrift 8s ease-in-out -2s infinite; --dx: -12px; --dy: 10px; --r: 2deg; position: absolute; right: 5%; top: 13%; width: 11%; max-width: 220px; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 33%; top: 54%; width: 9%; max-width: 180px; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift" src="/_blob/d084647f00c01c76cbc557025549c913" alt="" style="animation: clDrift 7.5s ease-in-out -1s infinite; --dx: -10px; --dy: -10px; --r: -1.5deg; position: absolute; right: 16%; top: 60%; width: 10%; max-width: 200px; aspect-ratio: 1; object-fit: cover">
+
+<sc-for list="{{folders}}" as="f" hint-placeholder-count="6">
+<div style="{{f.wrapStyle}}">
+<button onClick="{{f.pick}}" aria-pressed="{{f.pressed}}" aria-expanded="{{f.pressed}}" style="{{f.style}}">
+<svg viewBox="0 0 120 84" width="76" height="53" aria-hidden="true"><path d="M10 22 Q4 22 4 28 L4 74 Q4 80 10 80 L110 80 Q116 80 116 74 L116 12 Q116 6 110 6 L74 6 Q69 6 67 10 L61 19 Q59 22 54 22 Z" fill="#6DFFA3" stroke="#111111" stroke-width="3" stroke-linejoin="round"></path></svg>
+<span style="font-weight: 800; font-size: 14px; line-height: 1.2; color: #FFFFFF; white-space: nowrap; background: rgba(93,91,232,0.78); padding: 5px 14px; border-radius: 999px">{{f.title}}</span>
+</button>
+<sc-if value="{{f.isOpen}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="{{f.bubbleStyle}}">
+<span aria-hidden="true" style="{{f.tailStyle}}"></span>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-family: 'Aston', cursive; font-size: 34px; line-height: 1.3; color: #5D5BE8">{{f.title}}</span><button onClick="{{f.close}}" aria-label="Cerrar" style="width: 36px; height: 36px; flex: none; border-radius: 50%; border: none; background: #ECEBFF; color: #17163A; font-size: 14px; cursor: pointer">✕</button></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5">{{f.desc}}</p>
+<a href="#contacto" style="font-weight: 800; font-size: 14px">PEDILO EN LA COMANDA →</a>
+</div>
+</sc-if>
+</div>
+</sc-for>
+</section>
+
+<section id="curso">
+<div style="position: relative">
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 24px 0">
+<div style="position: relative; background-color: #17163A; color: #FFFFFF; border-radius: 40px; overflow: hidden; display: flex; flex-wrap: wrap; min-height: 720px">
+<video ref="{{vidRef}}" src="/_blob/ce7c0edb43f99f9a379de838df6b4d4c" poster="/_blob/874e0acb7fd2ed33891239a615f5dece" autoPlay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(23,22,58,0.82) 0%, rgba(23,22,58,0.6) 40%, rgba(23,22,58,0.1) 70%)"></div>
+<div style="position: absolute; z-index: 2; right: 3%; top: 6%; display: flex; justify-content: flex-end">
+<div style="display: flex; align-items: flex-end; gap: 12px">
+<div role="status" aria-live="polite" style="position: relative; max-width: 210px; margin-bottom: 46px; background: #FFFDF5; color: #17163A; border: 2px solid #5D5BE8; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 12px 28px rgba(0,0,0,0.3)">
+<span style="font-size: 12.5px; font-weight: 700; line-height: 1.4">{{tip}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center">
+<button onClick="{{nextTip}}" style="background: #ECEBFF; color: #5D5BE8; border: none; border-radius: 999px; padding: 4px 10px; min-height: 28px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 10.5px; letter-spacing: 0.2px; cursor: pointer">OTRO CONSEJO</button>
+<a href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="font-weight: 800; font-size: 10.5px; letter-spacing: 0.2px">VER EL CURSO →</a>
+</div>
+<span aria-hidden="true" style="position: absolute; right: -8px; bottom: 18px; width: 13px; height: 13px; background: #FFFDF5; border-right: 2px solid #5D5BE8; border-top: 2px solid #5D5BE8; transform: rotate(45deg)"></span>
+</div>
+<button class="cl-bob" onClick="{{nextTip}}" aria-label="Asistente de Clericó: dame otro consejo" style="position: relative; flex: none; width: 96px; padding: 0; border: none; background: transparent; cursor: pointer; --r: -4deg">
+<img src="/_blob/6df71c476f3cecdf644373cd50170ba8" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(4px 0 0 #FFFFFF) drop-shadow(-4px 0 0 #FFFFFF) drop-shadow(0 4px 0 #FFFFFF) drop-shadow(0 -4px 0 #FFFFFF)">
+</button>
+</div>
+</div>
+<div style="position: relative; z-index: 1; flex: 0 1 560px; min-width: 0; padding: 56px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; text-shadow: 0 1px 10px rgba(10,10,40,0.35)">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px; letter-spacing: 2px; color: #6DFFA3">CURSO ONLINE</span>
+<h2 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(72px, 8vw, 116px); line-height: 1.04; text-transform: uppercase; color: #FFFFFF">Comandá tu<br>creatividad</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 16px">
+<li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Crear una base sólida para tu marca</li>
+<li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Aprender a usar Canva y CapCut</li>
+<li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Organizar tu contenido y escribir guiones</li>
+<li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>Combinar tipografías y colores</li>
+<li style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="flex: none; width: 9px; height: 9px; border-radius: 50%; background: #6DFFA3"></span>PDFs, landings de trabajo y calendario de contenido</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: baseline">
+<span style="font-family: 'Groot', sans-serif; font-size: 64px; line-height: 1.04; color: #6DFFA3">$60.000</span>
+</div>
+<a href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 13px; letter-spacing: 0.2px; padding: 11px 22px; border-radius: 999px; text-shadow: none">QUIERO EL CURSO</a>
+</div>
+</div>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px">
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; margin: 72px 0 24px">
+<h3 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.3; color: #5D5BE8">Lo que dicen los alumnos</h3>
+<div style="display: flex; align-items: center; gap: 12px">
+<button onClick="{{tPrev}}" aria-label="Testimonios anteriores" style="width: 52px; height: 52px; border-radius: 50%; border: 2px solid #5D5BE8; background: transparent; color: #5D5BE8; font-size: 22px; cursor: pointer">←</button>
+<span style="font-family: 'Space Mono', monospace; font-size: 14px; color: #5D5BE8; min-width: 44px; text-align: center">{{tLabel}}</span>
+<button onClick="{{tNext}}" aria-label="Testimonios siguientes" style="width: 52px; height: 52px; border-radius: 50%; border: none; background: #5D5BE8; color: #FFFFFF; font-size: 22px; cursor: pointer">→</button>
+</div>
+</div>
+<div style="overflow: hidden">
+<div class="cl-pages" style="{{tTrack}}">
+<sc-for list="{{tPages}}" as="pg" hint-placeholder-count="3">
+<div aria-hidden="{{pg.hidden}}" style="flex: 0 0 100%; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{pg.items}}" as="q" hint-placeholder-count="3">
+<figure style="margin: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.55; flex: 1">“{{q.text}}”</blockquote>
+<figcaption style="font-weight: 800; color: #5D5BE8">{{q.who}} <span style="font-weight: 500; color: #4A4870">· {{q.role}}</span></figcaption>
+</figure>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Testimonios de clientes" style="background: #ECEBFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
+<div style="flex: 1 1 300px; max-width: 400px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Aston', cursive; font-weight: 400; font-size: clamp(48px, 4.6vw, 70px); line-height: 1.3; color: #5D5BE8">Marca lista, corazón contento</h2>
+<p style="margin: 0; font-size: 16px; color: #4A4870">Lo que nos dicen los clientes después de cada proyecto.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<figure class="cl-drift" style="animation: clDrift 7s ease-in-out infinite; --dx: 6px; --dy: -8px; --r: -0.6deg; margin: 0; display: flex; align-items: center">
+<img src="/_blob/1237419ae04e10e519335c8744968740" alt="Logo de Estudio Kiva" style="position: relative; z-index: 2; flex: none; width: clamp(84px, 9vw, 124px); height: auto">
+<div style="flex: 1; min-width: 0; margin-left: -40px; background: #6564F2; color: #FFFFFF; border-radius: 32px; padding: 24px 28px 24px 56px; display: flex; flex-direction: column; gap: 10px">
+<blockquote style="margin: 0; font-size: 14.5px; line-height: 1.55; font-weight: 500">“Una profesional del carajo. No solo por el resultado, sino por la capacidad de entender y transmitir exactamente lo que queríamos comunicar con Estudio KIVA. Lograste llevar una identidad y plasmarla en el manual de marca de una manera que nos representa muchísimo. Fue un placer trabajar con vos. 🤍”</blockquote>
+<figcaption style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #6DFFA3">Lu · Dueña de Estudio Kiva</figcaption>
+</div>
+</figure>
+<figure class="cl-drift" style="animation: clDrift 8s ease-in-out -3s infinite; --dx: -6px; --dy: 8px; --r: 0.6deg; margin: 0; display: flex; align-items: center">
+<img src="/_blob/5b980c80b7c27ebdcafeb2b5a1ba8ed1" alt="Yuyito, personaje de Senderos" style="position: relative; z-index: 2; flex: none; width: clamp(80px, 8.5vw, 116px); height: auto">
+<div style="flex: 1; min-width: 0; margin-left: -46px; background: #BEBAFF; border-radius: 999px; padding: 14px 30px 12px 62px; display: flex; flex-direction: column; gap: 4px">
+<audio ref="{{audRef}}" src="/_blob/fcd579c57007816a1e2ff7beaab1f758" preload="metadata"></audio>
+<div style="display: flex; align-items: center; gap: 14px">
+<button onClick="{{aToggle}}" aria-label="{{aAria}}" style="width: 44px; height: 44px; flex: none; border: none; border-radius: 50%; background: #5D5BE8; color: #FFFFFF; font-size: 15px; cursor: pointer">{{aIcon}}</button>
+<div onClick="{{aSeek}}" aria-hidden="true" style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 3px; height: 32px; cursor: pointer">
+<sc-for list="{{aBars}}" as="b" hint-placeholder-count="48">
+<span style="{{b.style}}"></span>
+</sc-for>
+</div>
+</div>
+<figcaption style="display: flex; justify-content: space-between; padding-left: 58px; font-size: 12px; color: #17163A"><span style="font-family: 'Montserrat', sans-serif; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #5D5BE8">Agos · Dueña de Yerba Senderos</span><span>{{aTimeLabel}}</span></figcaption>
+</div>
+</figure>
+</div>
+</div>
+</section>
+
+<section id="contacto" style="background: #5D5BE8; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; color: #6DFFA3">Consultorías</span>
+<h2 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(120px, 23.5vw, 340px); line-height: 1; white-space: nowrap; text-transform: uppercase">Chinchin</h2>
+<p style="margin: 0; max-width: 460px; font-size: 18px; color: #ECEBFF">Revisamos tu marca, ordenamos ideas y armamos juntos el próximo paso. Mandanos tu comanda y te respondemos.</p>
+<div role="img" aria-label="Dos sillas y una mesa menta con una jarra de clericó" style="position: relative; width: 100%; max-width: 480px">
+<img src="/_blob/4c1dafb288f616efa9ec78b87b338e68" alt="" style="width: 100%; height: auto; display: block">
+<img class="cl-drift" src="/_blob/1c3d6f78adefa9995445bedfd23c2746" alt="" style="animation: clDrift 3.2s ease-in-out infinite; --dx: -2px; --dy: 4px; --r: -10deg; position: absolute; left: 48.15%; top: 25.38%; width: 7.61%">
+<img class="cl-drift" src="/_blob/6d195893edb074b58bff3928aa3bfd14" alt="" style="animation: clDrift 3.8s ease-in-out -1s infinite; --dx: 3px; --dy: -4px; --r: 7deg; position: absolute; left: 39.94%; top: 27.62%; width: 8.21%">
+<img class="cl-drift" src="/_blob/8fa51fde0299733a7004cb0ae9271089" alt="" style="animation: clDrift 4.2s ease-in-out -2s infinite; --dx: -3px; --dy: -3px; --r: -6deg; position: absolute; left: 47.75%; top: 35.84%; width: 8.71%">
+<img class="cl-drift" src="/_blob/1b02c2ea02bf252d36f3ffb56bf1dd28" alt="" style="animation: clDrift 3.5s ease-in-out -0.5s infinite; --dx: 2px; --dy: -4px; --r: 9deg; position: absolute; left: 39.24%; top: 37.52%; width: 8.41%">
+</div>
+</div>
+
+<div style="flex: 0 1 440px; min-width: 300px; filter: drop-shadow(0 18px 30px rgba(20,16,90,0.35))">
+<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; background-image: radial-gradient(circle at 10px 0, #5D5BE8 8px, transparent 8.5px); background-size: 20px 14px"></div>
+<form onSubmit="{{send}}" style="background: #FFFDF5; color: #1B1A3A; padding: 16px 28px 24px; display: flex; flex-direction: column; gap: 12px; font-family: 'Space Mono', monospace; font-size: 14px; position: relative">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 18px; color: #5D5BE8">estudio clericó</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Comanda N.º 0{{orderNum}}</span>
+</div>
+<div aria-hidden="true" style="border-top: 2px dashed #1B1A3A"></div>
+<label style="display: flex; flex-direction: column; gap: 4px">Nombre
+<input type="text" required style="border: none; border-bottom: 2px dotted #1B1A3A; background: transparent; padding: 8px 2px; font-family: 'Space Mono', monospace; font-size: 16px; color: #1B1A3A"></label>
+<label style="display: flex; flex-direction: column; gap: 4px">Email
+<input type="email" required style="border: none; border-bottom: 2px dotted #1B1A3A; background: transparent; padding: 8px 2px; font-family: 'Space Mono', monospace; font-size: 16px; color: #1B1A3A"></label>
+<fieldset style="border: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<legend style="padding: 0 0 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px">¿Qué vas a pedir?</legend>
+<sc-for list="{{orderItems}}" as="o" hint-placeholder-count="8">
+<label style="display: flex; align-items: center; gap: 8px; border: 1.5px solid #9A97C9; border-radius: 999px; padding: 6px 14px 6px 10px; min-height: 32px; cursor: pointer; font-size: 13px"><input class="cl-check" type="checkbox">{{o}}</label>
+</sc-for>
+</fieldset>
+<label style="display: flex; flex-direction: column; gap: 4px">Contanos tu idea
+<textarea rows="3" style="border: 2px dashed #9A97C9; border-radius: 6px; background: transparent; padding: 8px; font-family: 'Space Mono', monospace; font-size: 15px; color: #1B1A3A; resize: vertical"></textarea></label>
+<button type="submit" style="margin-top: 4px; background: #6DFFA3; color: #5D5BE8; border: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 17px; text-transform: uppercase; padding: 16px 24px; border-radius: 999px; cursor: pointer">Mandar comanda</button>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<p role="status" style="margin: 0; text-align: center; font-weight: 700; color: #5D5BE8">¡Pedido en marcha! Te escribimos pronto.</p>
+</sc-if>
+</form>
+<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; background-image: radial-gradient(circle at 10px 14px, #5D5BE8 8px, transparent 8.5px); background-size: 20px 14px"></div>
+</div>
+</div>
+</section>
+
+<section aria-label="Seguinos en Instagram" style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 24px">
+<div style="border: 1px solid #E2E1F4; border-radius: 28px; padding: 36px 36px 28px; display: flex; flex-direction: column; gap: 28px; box-shadow: 0 18px 40px rgba(46,46,168,0.08)">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center">
+<div style="flex: none; width: 132px; height: 132px; border-radius: 50%; padding: 4px; background: linear-gradient(135deg, #6DFFA3, #5D5BE8)"><img src="/_blob/fa080ac79f3a5d2883ae2c853c594cdc" alt="" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; border: 4px solid #FFFFFF; box-sizing: border-box"></div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<span style="font-weight: 800; font-size: 24px; color: #17163A">estudio.clerico</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; color: #17163A"><span><strong>50</strong> publicaciones</span><span><strong>2014</strong> seguidores</span><span><strong>310</strong> seguidos</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; font-size: 15px; line-height: 1.5; color: #17163A">
+<strong>Estudio Clericó</strong>
+<span style="color: #6E6C8C">Creador digital</span>
+<span>Estudio creativo AR | Brindando ideas 🥂</span>
+<span style="font-weight: 700; color: #5D5BE8">linktr.ee/estudioclerico</span>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px 28px">
+<sc-for list="{{igHl}}" as="h" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; color: #17163A; font-size: 13px; font-weight: 700">
+<span style="width: 78px; height: 78px; border-radius: 50%; padding: 3px; border: 2px solid #E2E1F4; box-sizing: border-box"><img src="{{h.img}}" alt="" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block"></span>{{h.label}}</div>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 6px">
+<sc-for list="{{igPosts}}" as="g" hint-placeholder-count="4">
+<div style="display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 6px; background: #ECEBFF">
+<img src="{{g.img}}" alt="{{g.name}}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+</sc-for>
+</div>
+<a href="https://www.instagram.com/estudio.clerico/" style="align-self: center; background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 14px; letter-spacing: 0.2px; padding: 13px 26px; border-radius: 999px">SEGUINOS EN LA BARRA</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #5D5BE8; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; font-weight: 700; font-size: 14px">
+<a href="mailto:clericocrea@gmail.com" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">clericocrea@gmail.com</a>
+<a href="https://www.instagram.com/estudio.clerico/" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; text-decoration: none; padding: 10px 0"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>@estudio.clerico</a>
+</div>
+<nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; font-size: 14px">
+<a href="#proyectos" style="color: #6DFFA3; text-decoration: none; padding: 10px 0">Proyectos</a>
+<a href="#servicios" style="color: #6DFFA3; text-decoration: none; padding: 10px 0">Servicios</a>
+<a href="#curso" style="color: #6DFFA3; text-decoration: none; padding: 10px 0">Curso</a>
+<a href="#contacto" style="color: #6DFFA3; text-decoration: none; padding: 10px 0">Consultorías</a>
+</nav>
+<span style="font-size: 13px; color: #ECEBFF">©2026 estudio clericó</span>
+</div>
+</footer>
+
+<sc-if value="{{hasOpen}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="{{openName}}" style="position: fixed; inset: 0; z-index: 50; background: rgba(23,22,58,0.86); overflow-y: auto">
+<div style="max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px">
+<div style="position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #5D5BE8; border-radius: 0 0 20px 20px; padding: 12px 20px; color: #FFFFFF">
+<span style="font-weight: 800; font-size: 22px">{{openName}}</span>
+<button onClick="{{close}}" aria-label="Cerrar proyecto" style="width: 48px; height: 48px; border-radius: 50%; border: none; background: #6DFFA3; color: #17163A; font-size: 20px; font-weight: 800; cursor: pointer">✕</button>
+</div>
+<img src="{{openFull}}" alt="Proyecto completo de {{openName}}" style="display: block; width: 100%; height: auto; margin-top: 16px">
+</div>
+</div>
+</sc-if>
+</div>
+</template>
+<noscript><p style="padding:24px;font-family:sans-serif">Para ver esta web necesitás activar JavaScript.</p></noscript>
+<script>window.__ASSETS = {"05673400eab637da8a07b4ecf3465d1b": "assets/ig-hl4.jpg", "06e4747c23a7000a4a1166d7d56aca66": "assets/ig-hl2.jpg", "0902863c2ee9fbe0aa96c722268dd90b": "assets/cover2-senderos.jpg", "0ee400474833ed30d7bf0a31880f1977": "assets/logo-o.png", "10733fd0eab2c9ffa41a359fa115f20d": "assets/cover-06.jpg", "1237419ae04e10e519335c8744968740": "assets/kiva-logo.png", "1b02c2ea02bf252d36f3ffb56bf1dd28": "assets/jarra-sp3.png", "1c3d6f78adefa9995445bedfd23c2746": "assets/jarra-sp0.png", "28757c12eefbac30f570709cc8c5cee8": "assets/ig2-post4.jpg", "2efa464e3c9f0b6f2e0f97ce45607550": "assets/full-08.jpg", "32157ac38f206da6f6f1bc3f6062beb0": "assets/ArtGrootfontein.otf", "354048192ff88817a7e7827cbce01164": "assets/ig2-post3.jpg", "36c6c0b7b03b82fbf45fdd952c416dee": "assets/full-03.jpg", "3cf843ec70c9f394c08a1f265095a22c": "assets/el-copa.png", "47de79bed4540246edac3cb897bcd2a5": "assets/fondo-poster.jpg", "4c1dafb288f616efa9ec78b87b338e68": "assets/sillas-base.png", "52f3f94949ec8c08e4e137c13fc87565": "assets/ig2-post1.jpg", "5707a763926650d5d00f4ad9baa9e16b": "assets/tira-4.jpg", "5a2a54dd316d5bb0a059e3d011f19143": "assets/cover-01.jpg", "5b980c80b7c27ebdcafeb2b5a1ba8ed1": "assets/audio-yuyitos.png", "5f2e23ae5f35d726d319ada996e2670d": "assets/ig-hl1.jpg", "60c5e738edb7a29c1d71ca05b63f29ee": "assets/cover2-mamba.jpg", "66abbbcc9f29c2dacf505fe234d67768": "assets/full-10.jpg", "6848d42d52804e478ea26b1e494b7476": "assets/cover2-amina.jpg", "6b41fa92b628dba69e03793832d968ee": "assets/video-fondo-banner.mp4", "6d195893edb074b58bff3928aa3bfd14": "assets/jarra-sp1.png", "6df71c476f3cecdf644373cd50170ba8": "assets/el-mono.png", "7277de537c4ff7f7fe90b780543c53d1": "assets/cover-03.jpg", "7718a9e906f0eae34e0237b0c295612c": "assets/Montserrat-ExtraBoldItalic.ttf", "772fccb57ed7a9167dcd0b5e3f3d20bb": "assets/tira-2.jpg", "7824f24fec9fa0b3ea41eb1c45d71f31": "assets/ig-hl3.jpg", "7ba133a1bc2b3499fcdded7079f26a67": "assets/AstonScript.ttf", "7cbedb00e8327063ed208978bc4559d5": "assets/tira-3.jpg", "7de2e8b0d258eb9e6cbfde8cd75ce859": "assets/el-hielo.png", "840b6ec4d274abcdb5b51cdc5bc42e6c": "assets/cover2-kiva.jpg", "874e0acb7fd2ed33891239a615f5dece": "assets/curso-poster3.jpg", "8a733ff438629da8f6b3b263adad46b9": "assets/el-aceitunas.png", "8fa51fde0299733a7004cb0ae9271089": "assets/jarra-sp2.png", "98e4f478eed62e6985cdbb832282e7e1": "assets/full-04.jpg", "a4df1061345aacc1ac885ae102273f71": "assets/full-06.jpg", "a689c34a1b5f933f053b3804fa3956d9": "assets/cover-07.jpg", "b57f9f858707919bb163f93529391355": "assets/full-01.jpg", "c1bdcbadb278ee8bc5046c8a40db0cf4": "assets/ig2-post2.jpg", "c4ed26e793cccfff41200119a5cf5138": "assets/ig-hl5.jpg", "c6ac2a14d050728d8a7da9a23a8fdbd9": "assets/tira-5.jpg", "c6e5a3d8213341fc1655f161e866faf9": "assets/cover-10.jpg", "cd1aa95c36a34a97f70d840e563f8130": "assets/tira-1.jpg", "ce7c0edb43f99f9a379de838df6b4d4c": "assets/curso-fondo3.mp4", "d084647f00c01c76cbc557025549c913": "assets/tira-6.jpg", "dec1388f423641e6ca5562a65788d02f": "assets/full-07.jpg", "f5f3ae6ff3a37e6cefa888ed664509f9": "assets/full-05.jpg", "fa080ac79f3a5d2883ae2c853c594cdc": "assets/ig-avatar.jpg", "fcb93736db18d469c0d4567fb006dd02": "assets/full-02.jpg", "fcd579c57007816a1e2ff7beaab1f758": "assets/audio-senderos.mp4"};</script>
+<script src="runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { tab: 'Todos', folder: -1, tp: 0, tip: 0, aTime: 0, aDur: 45, aPlaying: false, open: -1, playing: -1, prog: [0, 0, 0], sent: false, orderNum: String(10 + Math.floor(Math.random() * 89)) };
+  }
+  vidRef = (el) => { if (el) { el.muted = true; const pl = el.play && el.play(); if (pl && pl.catch) pl.catch(() => {}); } };
+  audRef = (el) => {
+    this.aud = el;
+    if (el && !el._cl) {
+      el._cl = true;
+      const up = () => this.setState({ aTime: el.currentTime || 0, aDur: el.duration || 0 });
+      el.addEventListener('timeupdate', up); el.addEventListener('loadedmetadata', up);
+      el.addEventListener('play', () => this.setState({ aPlaying: true }));
+      el.addEventListener('pause', () => this.setState({ aPlaying: false }));
+      el.addEventListener('ended', () => this.setState({ aPlaying: false }));
+    }
+  };
+  componentDidMount() {
+    this.t = setInterval(() => {
+      const s = this.state; if (s.playing < 0) return;
+      const prog = s.prog.slice(); prog[s.playing] = Math.min(1, prog[s.playing] + 0.02);
+      this.setState({ prog, playing: prog[s.playing] >= 1 ? -1 : s.playing });
+    }, 250);
+  }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    const s = this.state, B = '/_blob/';
+    const projects = [
+      { tag: 'Packaging', b: true, name: 'Fika', what: 'Packaging para la línea de gomitas Fika: Creatine, Sleep & Relax y Super Greens.', cover: '5a2a54dd316d5bb0a059e3d011f19143', full: 'b57f9f858707919bb163f93529391355' },
+      { tag: 'Branding', b: true, name: 'Senderos', what: 'Identidad, packaging e ilustraciones para yerba mate Senderos.', cover: '0902863c2ee9fbe0aa96c722268dd90b', full: 'f5f3ae6ff3a37e6cefa888ed664509f9' },
+      { tag: 'Branding', b: true, name: 'Flamma & Gobbi', what: 'Identidad visual para un estudio de arquitectura: logo, paleta y aplicaciones.', cover: '7277de537c4ff7f7fe90b780543c53d1', full: '36c6c0b7b03b82fbf45fdd952c416dee' },
+      { tag: 'Branding', b: true, name: 'Dysis', what: 'Identidad y packaging para velas aromáticas.', cover: 'c6e5a3d8213341fc1655f161e866faf9', full: '66abbbcc9f29c2dacf505fe234d67768' },
+      { tag: 'Contenido', b: true, name: 'Mamba', what: 'Identidad y piezas para redes de una agencia de marketing y UGC.', cover: '60c5e738edb7a29c1d71ca05b63f29ee', full: '98e4f478eed62e6985cdbb832282e7e1' },
+      { tag: 'Branding', b: true, name: 'Amina', what: 'Identidad, íconos y piezas para una marca de pastelería.', cover: '6848d42d52804e478ea26b1e494b7476', full: '2efa464e3c9f0b6f2e0f97ce45607550' },
+      { tag: 'Elementos gráficos', b: false, name: 'Frávega', what: 'Ícono de envíos para la marca: el camión con el símbolo de Frávega.', cover: 'a689c34a1b5f933f053b3804fa3956d9', full: 'dec1388f423641e6ca5562a65788d02f' },
+      { tag: 'Branding', b: true, name: 'Bucaré', what: 'Identidad y logotipos para el desarrollo inmobiliario Bucaré.', cover: '10733fd0eab2c9ffa41a359fa115f20d', full: 'a4df1061345aacc1ac885ae102273f71' },
+      { tag: 'Contenido', b: true, name: 'Kiva', what: 'Identidad, mascota e íconos para Kiva, productora de contenido y filmación.', cover: '840b6ec4d274abcdb5b51cdc5bc42e6c', full: 'fcb93736db18d469c0d4567fb006dd02' }
+    ].map((p, i) => ({ ...p, cover: B + p.cover, full: B + p.full, idx: i, num: String(i + 1).padStart(2, '0') }));
+    const tabs = ['Todos', 'Branding', 'Contenido y gráfica'].map((id) => ({ label: id, pressed: s.tab === id ? 'true' : 'false',
+      pick: () => this.setState({ tab: id }),
+      style: "border-radius: 999px; padding: 10px 20px; min-height: 44px; cursor: pointer; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 13px; letter-spacing: 0.2px; text-transform: uppercase; border: none; " + (s.tab === id ? 'background: #5D5BE8; color: #FFFFFF' : 'background: transparent; color: #5D5BE8') }));
+    const shown = projects.filter((p) => p.b).map((p) => ({ ...p, open: () => this.setState({ open: p.idx }) }));
+    const op = s.open >= 0 ? projects[s.open] : null;
+
+    const tira = ['cd1aa95c36a34a97f70d840e563f8130', '772fccb57ed7a9167dcd0b5e3f3d20bb', '7cbedb00e8327063ed208978bc4559d5', '5707a763926650d5d00f4ad9baa9e16b', 'c6ac2a14d050728d8a7da9a23a8fdbd9', 'd084647f00c01c76cbc557025549c913'].map((x) => B + x);
+    const tiles = tira.concat(tira, tira, tira);
+
+    const services = [
+      { title: 'Branding', desc: 'La identidad completa de tu marca: estrategia, nombre, logo, paleta, tipografías y aplicaciones.', pos: 'left: 25%; top: 21%', side: 'r', vert: 't' },
+      { title: 'Rebranding', desc: 'Repensamos tu marca desde la raíz cuando ya no te representa.', pos: 'left: 60%; top: 30%', side: 'l', vert: 't' },
+      { title: 'Restyling', desc: 'Actualizamos tu identidad sin perder lo que la gente ya reconoce.', pos: 'left: 6%; top: 50%', side: 'r', vert: 't' },
+      { title: 'Elementos gráficos', desc: 'Ilustraciones, íconos, patrones y stickers propios para tu marca.', pos: 'left: 48%; top: 66%', side: 'r', vert: 'b' },
+      { title: 'Contenido', desc: 'Ideas, guiones, piezas y calendario para tus redes.', pos: 'right: 3%; top: 40%', side: 'l', vert: 't' },
+      { title: 'Filmación', desc: 'Grabamos y editamos videos para tu marca, del guion al corte final.', pos: 'left: 22%; top: 70%', side: 'r', vert: 'b' }
+    ];
+    const folders = services.map((f, i) => {
+      const open = s.folder === i, r = f.side === 'r', t = f.vert === 't';
+      return { ...f, isOpen: open, pressed: open ? 'true' : 'false',
+        pick: () => this.setState({ folder: open ? -1 : i }), close: () => this.setState({ folder: -1 }),
+        wrapStyle: 'position: absolute; ' + f.pos + '; z-index: ' + (open ? 8 : 2),
+        style: 'position: relative; background: transparent; border: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px; transition: transform .2s; transform: scale(' + (open ? 1.12 : 1) + ')',
+        bubbleStyle: 'position: absolute; ' + (r ? 'left: calc(100% + 16px)' : 'right: calc(100% + 16px)') + '; ' + (t ? 'top: 4px' : 'bottom: 4px') + '; width: 290px; background: #FFFDF5; color: #17163A; border-radius: 22px; padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 18px 36px rgba(0,0,0,0.35)',
+        tailStyle: 'position: absolute; width: 18px; height: 18px; background: #FFFDF5; transform: rotate(45deg); ' + (r ? 'left: -8px' : 'right: -8px') + '; ' + (t ? 'top: 26px' : 'bottom: 26px') };
+    });
+    const testis = [
+      { text: 'Amé hacer este curso! Te da todas las herramientas para pasar de tener una idea suelta a armar un proyecto de verdad', who: 'Florencia Frassia', role: 'alumna' },
+      { text: 'Muy buen curso!! Bajando y ordenando procesos que para un principiante como yo son un quilombo', who: 'Gustavo Diaz', role: 'alumno' },
+      { text: 'Es de esos cursos que no solo te dan herramientas, sino que también te hacen animarte y confiar más en vos.', who: 'Lourdes Gianinetto', role: 'alumna' },
+      { text: 'Coto es una gran profesional con una facilidad envidiable de explicar todos los temas del curso.', who: 'Juan Agustín Sanchez', role: 'alumno' },
+      { text: 'Muy completo y llevadero. Todas las explicaciones son re didácticas y tiene material complementario', who: 'Sol Acosta', role: 'alumna' },
+      { text: 'Súper claro en todo el proceso de creación de marca, con ejercicios y referencias útiles.', who: 'Santiago Cortina', role: 'alumno' }
+    ];
+    const tips = ['¡Hola! Parece que querés comandar tu creatividad. ¿Te ayudo?', 'Son clases grabadas para ver a tu ritmo, con material descargable.', 'Aprendés Canva, CapCut, guiones y cómo armar tu calendario de contenido.', 'Vas a estar bien. No tenés opción.'];
+    const tn = Math.ceil(testis.length / 3), tp = s.tp % tn;
+    const tPages = Array.from({ length: tn }, (_, k) => ({ hidden: k === tp ? 'false' : 'true', items: testis.slice(k * 3, k * 3 + 3) }));
+    const tTrack = 'display: flex; transform: translateX(-' + (tp * 100) + '%)';
+    const tPrev = () => this.setState({ tp: (tp + tn - 1) % tn }), tNext = () => this.setState({ tp: (tp + 1) % tn });
+    const tLabel = (tp + 1) + ' / ' + tn;
+    const fmt = (x) => Math.floor(x / 60) + ':' + String(Math.floor(x % 60)).padStart(2, '0');
+    const fmtT = (x) => { x = isFinite(x) ? x : 0; return Math.floor(x / 60) + ':' + String(Math.floor(x % 60)).padStart(2, '0'); };
+    const aPr = s.aDur > 0 ? Math.min(1, s.aTime / s.aDur) : 0, NB = 48;
+    const aBars = Array.from({ length: NB }, (_, j) => ({ style: 'flex: 1; min-width: 2px; border-radius: 2px; height: ' + (20 + Math.round(Math.abs(Math.sin((j + 1) * 1.37) * Math.cos((j + 1) * 0.41)) * 80)) + '%; background: ' + (j / NB < aPr ? '#5D5BE8' : 'rgba(93,91,232,0.35)') }));
+    return {
+      igPosts: [['El barroco es un dump', '52f3f94949ec8c08e4e137c13fc87565'], ['Diseñar es más fácil de lo que parece', 'c1bdcbadb278ee8bc5046c8a40db0cf4'], ['Coronados de gloria', '354048192ff88817a7e7827cbce01164'], ['El goat del packaging', '28757c12eefbac30f570709cc8c5cee8']].map(([name, id]) => ({ name, img: B + id })),
+      igHl: [['Curso', '5f2e23ae5f35d726d319ada996e2670d'], ['Proyectos', '06e4747c23a7000a4a1166d7d56aca66'], ['Profe Coto', '7824f24fec9fa0b3ea41eb1c45d71f31'], ['Presupuestos', '05673400eab637da8a07b4ecf3465d1b'], ['Servicios', 'c4ed26e793cccfff41200119a5cf5138']].map(([label, id]) => ({ label, img: B + id })),
+      vidRef: this.vidRef, audRef: this.audRef, aBars, aIcon: s.aPlaying ? '❚❚' : '▶', aAria: s.aPlaying ? 'Pausar audio de Senderos' : 'Reproducir audio de Senderos',
+      aTimeLabel: fmtT(s.aTime) + ' / ' + fmtT(s.aDur),
+      aToggle: () => { const el = this.aud; if (!el) return; if (el.paused) { const pl = el.play(); if (pl && pl.catch) pl.catch(() => {}); } else el.pause(); },
+      aSeek: (e) => { const el = this.aud; if (!el || !(el.duration > 0)) return; const r = e.currentTarget.getBoundingClientRect(); el.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * el.duration; },
+ tip: tips[s.tip % tips.length], nextTip: () => this.setState((st) => ({ tip: st.tip + 1 })), tabs, shown, tiles, services, folders, testis, tPages, tTrack, tPrev, tNext, tLabel, orderNum: s.orderNum,
+      orderItems: services.map((x) => x.title).concat(['Consultoría', 'Curso']),
+      hasOpen: !!op, openName: op ? op.name : '', openFull: op ? op.full : '', close: () => this.setState({ open: -1 }),
+      sent: s.sent, send: (e) => {
+        e.preventDefault();
+        const f = e.currentTarget, q = (sel) => f.querySelector(sel);
+        const nombre = (q('input[type=text]') || {}).value || '', email = (q('input[type=email]') || {}).value || '';
+        const pedido = Array.from(f.querySelectorAll('input[type=checkbox]')).filter((c) => c.checked).map((c) => '- ' + c.parentNode.textContent.trim()).join('\n');
+        const idea = (q('textarea') || {}).value || '';
+        const body = 'Nombre: ' + nombre + '\nEmail: ' + email + '\n\nPedido:\n' + (pedido || '-') + '\n\nIdea:\n' + idea;
+        window.location.href = 'mailto:clericocrea@gmail.com?subject=' + encodeURIComponent('Comanda N.º 0' + s.orderNum + ' - ' + nombre) + '&body=' + encodeURIComponent(body);
+        this.setState({ sent: true });
+      }
+    };
+  }
+}
+mountDC(Component, document.getElementById('tpl'), document.getElementById('app'));
+</script>
+</body>
+</html>
